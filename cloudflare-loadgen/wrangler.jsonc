@@ -1,0 +1,9 @@
+{
+  "name": "scb-loadgen",
+  "main": "src/index.js",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": true,
+  "containers": [{ "class_name": "LoadGen", "image": "./container/Dockerfile", "max_instances": 100, "instance_type": "standard-1" }],
+  "durable_objects": { "bindings": [{ "name": "LOADGEN", "class_name": "LoadGen" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["LoadGen"] }]
+}

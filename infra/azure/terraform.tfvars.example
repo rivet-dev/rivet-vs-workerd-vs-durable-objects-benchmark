@@ -1,0 +1,3 @@
+resource_group = "workerd-slow-writes"
+location = "eastus2"
+ssh_source_cidrs = ["203.0.113.10/32"] # replace with your egress IP

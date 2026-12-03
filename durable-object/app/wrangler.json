@@ -1,0 +1,9 @@
+{
+  "name": "slow-writes-benchmark",
+  "main": "index.js",
+  "compatibility_date": "2026-10-01",
+  "durable_objects": {
+    "bindings": [{ "name": "ACTORS", "class_name": "LoadActor" }]
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["LoadActor"] }]
+}

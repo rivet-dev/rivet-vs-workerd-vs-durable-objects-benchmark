@@ -1,0 +1,170 @@
+[
+ {
+  "platform": "cloudflare",
+  "run": "cf-20261130-cloudflare-4",
+  "level": 1024,
+  "nodes": 0,
+  "monthly_usd": 358.03
+ },
+ {
+  "platform": "cloudflare",
+  "run": "cf-20261130-cloudflare-4",
+  "level": 2000,
+  "nodes": 0,
+  "monthly_usd": 699.51
+ },
+ {
+  "platform": "cloudflare",
+  "run": "cf-20261130-cloudflare-4",
+  "level": 5000,
+  "nodes": 0,
+  "monthly_usd": 1747.26
+ },
+ {
+  "platform": "cloudflare",
+  "run": "cf-20261130-cloudflare-4",
+  "level": 10000,
+  "nodes": 0,
+  "monthly_usd": 3492.99
+ },
+ {
+  "platform": "cloudflare",
+  "run": "cf-20261130-cloudflare-4",
+  "level": 15000,
+  "nodes": 0,
+  "monthly_usd": 5242.51
+ },
+ {
+  "platform": "cloudflare",
+  "run": "cf-20261130-cloudflare-6",
+  "level": 25000,
+  "nodes": 0,
+  "monthly_usd": 8737
+ },
+ {
+  "platform": "rivet",
+  "run": "rivet-20261130T0703Z-six-small",
+  "level": 1024,
+  "nodes": 6,
+  "monthly_usd": 216.1
+ },
+ {
+  "platform": "rivet",
+  "run": "rivet-20261130T0703Z-six",
+  "level": 2000,
+  "nodes": 6,
+  "monthly_usd": 212.3
+ },
+ {
+  "platform": "rivet",
+  "run": "rivet-20261130T0703Z-six",
+  "level": 5000,
+  "nodes": 6,
+  "monthly_usd": 232.61
+ },
+ {
+  "platform": "rivet",
+  "run": "rivet-20261130T0703Z-six",
+  "level": 10000,
+  "nodes": 6,
+  "monthly_usd": 242.03
+ },
+ {
+  "platform": "rivet",
+  "run": "rivet-20261130T0703Z-twelve",
+  "level": 15000,
+  "nodes": 12,
+  "monthly_usd": 311.63
+ },
+ {
+  "platform": "rivet",
+  "run": "rivet-20261130T0703Z-twelve",
+  "level": 20000,
+  "nodes": 12,
+  "monthly_usd": 356.15
+ },
+ {
+  "platform": "rivet",
+  "run": "rivet-20261203T0722Z-fifty",
+  "level": 25000,
+  "nodes": 24,
+  "monthly_usd": 458.87
+ },
+ {
+  "platform": "rivet",
+  "run": "rivet-20261203T0722Z-fifty",
+  "level": 50000,
+  "nodes": 24,
+  "monthly_usd": 543.84
+ },
+ {
+  "platform": "workerd",
+  "run": "workerd-20261203T1847Z-six",
+  "level": 1024,
+  "nodes": 6,
+  "monthly_usd": 2676.09
+ },
+ {
+  "platform": "workerd",
+  "run": "workerd-20261203T1847Z-six",
+  "level": 2000,
+  "nodes": 6,
+  "monthly_usd": 5152.85
+ },
+ {
+  "platform": "workerd",
+  "run": "workerd-20261203T1847Z-six",
+  "level": 5000,
+  "nodes": 6,
+  "monthly_usd": 12835.44
+ },
+ {
+  "platform": "workerd",
+  "run": "workerd-20261203T1847Z-six",
+  "level": 10000,
+  "nodes": 6,
+  "monthly_usd": 25369.6
+ },
+ {
+  "platform": "workerd",
+  "run": "workerd-20261203T1847Z-twelve",
+  "level": 15000,
+  "nodes": 12,
+  "monthly_usd": 38245.75
+ },
+ {
+  "platform": "workerd",
+  "run": "workerd-20261203T1847Z-twelve",
+  "level": 20000,
+  "nodes": 12,
+  "monthly_usd": 50561.71
+ },
+ {
+  "platform": "workerd",
+  "run": "workerd-20261203T1847Z-twentyfour",
+  "level": 25000,
+  "nodes": 24,
+  "monthly_usd": 63740.18
+ },
+ {
+  "platform": "workerd",
+  "run": "workerd-20261203T1847Z-fifty",
+  "level": 50000,
+  "nodes": 24,
+  "monthly_usd": 122896.79
+ },
+ {
+  "platform": "cloudflare",
+  "run": "cf-20261203-containers",
+  "level": 20000,
+  "nodes": 0,
+  "monthly_usd": 6221.97
+ },
+ {
+  "platform": "cloudflare",
+  "run": "cf-20261203-containers",
+  "level": 50000,
+  "nodes": 0,
+  "monthly_usd": 15554.92
+ }
+]

@@ -1,0 +1,192 @@
+[
+ {
+  "platform": "rivet",
+  "run": "rivet-20261130T0703Z-six-small",
+  "level": 1024,
+  "nodes": 6,
+  "failed_pct": 0.0,
+  "p99_ms": 3.585
+ },
+ {
+  "platform": "rivet",
+  "run": "rivet-20261130T0703Z-six",
+  "level": 2000,
+  "nodes": 6,
+  "failed_pct": 0.0,
+  "p99_ms": 3.78
+ },
+ {
+  "platform": "rivet",
+  "run": "rivet-20261130T0703Z-six",
+  "level": 5000,
+  "nodes": 6,
+  "failed_pct": 0.0,
+  "p99_ms": 4.366
+ },
+ {
+  "platform": "rivet",
+  "run": "rivet-20261130T0703Z-six",
+  "level": 10000,
+  "nodes": 6,
+  "failed_pct": 0.0,
+  "p99_ms": 6.406
+ },
+ {
+  "platform": "rivet",
+  "run": "rivet-20261130T0703Z-twelve",
+  "level": 15000,
+  "nodes": 12,
+  "failed_pct": 0.0,
+  "p99_ms": 5.345
+ },
+ {
+  "platform": "rivet",
+  "run": "rivet-20261130T0703Z-twelve",
+  "level": 20000,
+  "nodes": 12,
+  "failed_pct": 0.0,
+  "p99_ms": 6.176
+ },
+ {
+  "platform": "rivet",
+  "run": "rivet-20261130T0703Z-twentyfour",
+  "level": 25000,
+  "nodes": 24,
+  "failed_pct": 0.0,
+  "p99_ms": 5.227
+ },
+ {
+  "platform": "rivet",
+  "run": "rivet-20261203T0722Z-fifty",
+  "level": 50000,
+  "nodes": 24,
+  "failed_pct": 0.0,
+  "p99_ms": 9.248
+ },
+ {
+  "platform": "workerd",
+  "run": "workerd-20261203T1847Z-six",
+  "level": 1024,
+  "nodes": 6,
+  "failed_pct": 0.0,
+  "p99_ms": 148.966
+ },
+ {
+  "platform": "workerd",
+  "run": "workerd-20261203T1847Z-six",
+  "level": 2000,
+  "nodes": 6,
+  "failed_pct": 0.0,
+  "p99_ms": 123.835
+ },
+ {
+  "platform": "workerd",
+  "run": "workerd-20261203T1847Z-six",
+  "level": 5000,
+  "nodes": 6,
+  "failed_pct": 0.0160000000000049,
+  "p99_ms": 362.446
+ },
+ {
+  "platform": "workerd",
+  "run": "workerd-20261203T1847Z-six",
+  "level": 10000,
+  "nodes": 6,
+  "failed_pct": 3.240333333333334,
+  "p99_ms": 1357.962
+ },
+ {
+  "platform": "workerd",
+  "run": "workerd-20261203T1847Z-twelve",
+  "level": 15000,
+  "nodes": 12,
+  "failed_pct": 0.26311111111111396,
+  "p99_ms": 513.11
+ },
+ {
+  "platform": "workerd",
+  "run": "workerd-20261203T1847Z-twelve",
+  "level": 20000,
+  "nodes": 12,
+  "failed_pct": 5.204500000000001,
+  "p99_ms": 1590.058
+ },
+ {
+  "platform": "workerd",
+  "run": "workerd-20261203T1847Z-twentyfour",
+  "level": 25000,
+  "nodes": 24,
+  "failed_pct": 2.1850666666666685,
+  "p99_ms": 1152.166
+ },
+ {
+  "platform": "workerd",
+  "run": "workerd-20261203T1847Z-fifty",
+  "level": 50000,
+  "nodes": 24,
+  "failed_pct": 21.57606666666667,
+  "p99_ms": 3135.089
+ },
+ {
+  "platform": "cloudflare",
+  "run": "cf-20261130-cloudflare-4",
+  "level": 1024,
+  "nodes": 0,
+  "failed_or_slow_sent_pct": 0.0098,
+  "p99_ms": 51.2
+ },
+ {
+  "platform": "cloudflare",
+  "run": "cf-20261130-cloudflare-4",
+  "level": 2000,
+  "nodes": 0,
+  "failed_or_slow_sent_pct": 0.0017,
+  "p99_ms": 50.6
+ },
+ {
+  "platform": "cloudflare",
+  "run": "cf-20261130-cloudflare-4",
+  "level": 5000,
+  "nodes": 0,
+  "failed_or_slow_sent_pct": 0.0074,
+  "p99_ms": 51.0
+ },
+ {
+  "platform": "cloudflare",
+  "run": "cf-20261130-cloudflare-4",
+  "level": 10000,
+  "nodes": 0,
+  "failed_or_slow_sent_pct": 0.005,
+  "p99_ms": 54.1
+ },
+ {
+  "platform": "cloudflare",
+  "run": "cf-20261130-cloudflare-4",
+  "level": 15000,
+  "nodes": 0,
+  "failed_or_slow_sent_pct": 0.0016,
+  "p99_ms": 73.0
+ },
+ {
+  "platform": "cloudflare",
+  "run": "cf-20261130-cloudflare-6",
+  "level": 25000,
+  "nodes": 0,
+  "failed_or_slow_sent_pct": 0.0029,
+  "p99_ms": 115.2
+ },
+ {
+  "platform": "cloudflare",
+  "run": "cf-20261203-containers",
+  "level": 20000,
+  "failed_or_slow_sent_pct": 0.0104,
+  "p99_ms": 119.3
+ },
+ {
+  "platform": "cloudflare",
+  "run": "cf-20261203-containers",
+  "level": 50000,
+  "failed_or_slow_sent_pct": 0.1304,
+  "p99_ms": 102.3
+ }
+]

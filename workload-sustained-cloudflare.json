@@ -1,0 +1,29 @@
+{
+  "levels": [
+    1024,
+    2000,
+    5000,
+    10000,
+    15000,
+    20000,
+    25000,
+    50000
+  ],
+  "settle_seconds": 120,
+  "measure_seconds": 300,
+  "write_interval_ms": 10000,
+  "write_jitter_fraction": 0.2,
+  "payload_bytes": 64,
+  "rows_per_actor": 16,
+  "nodes": 0,
+  "seed": 20261106,
+  "scenario": "churn",
+  "lifetime_ms": 60000,
+  "retirement": "sleep_retain_data",
+  "replacement": "fresh_actor",
+  "connection_setup_retries": {
+    "close_code": 1012,
+    "max_retries": 5,
+    "initial_backoff_ms": 100
+  }
+}

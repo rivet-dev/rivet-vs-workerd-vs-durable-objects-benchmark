@@ -1,0 +1,8 @@
+{
+  "rivet_engine": "3.1.1",
+  "rivetkit": "3.1.1",
+  "workerd": "1.20261202.1",
+  "workerd_commit": "2358d16361402f5f378d05940fdda4a46e5e8df7",
+  "node": "24.10.0",
+  "pnpm": "10.13.1"
+}
